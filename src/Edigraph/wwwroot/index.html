@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EDI NuGet Dependency Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>EDI NuGet Dependency Map</h1>
+    <div class="controls">
+      <div class="seg" id="views" role="group" aria-label="Branch to show" hidden></div>
+      <button type="button" class="btn" id="refresh"><span>Refresh</span></button>
+      <span class="stamp" id="stamp" role="status" aria-live="polite"></span>
+    </div>
+    <div class="notes" id="notes"></div>
+  </header>
+  <div class="panel map"><svg id="map" role="img" aria-label="Dependency map of API repos to EDI NuGet packages"></svg></div>
+  <p class="empty" id="empty" hidden>No data yet. Click Refresh to read the repositories.</p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

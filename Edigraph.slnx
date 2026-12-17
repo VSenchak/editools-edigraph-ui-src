@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Edigraph/Edigraph.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Edigraph.Tests/Edigraph.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,850 @@
+{
+  "generatedAt": "2026-12-17T08:33:25.9730773+00:00",
+  "latest": {
+    "conv": "7.5.1",
+    "val": "1.1.4",
+    "spec": "3.5.2",
+    "core": "6.1.1",
+    "rend": "1.2.6",
+    "parser": "1.2.6",
+    "av": "1.0.0",
+    "client": "10.1.0",
+    "eshared": "1.2.6"
+  },
+  "deps": {
+    "client@7.6.1": [],
+    "conv@7.5.1": [
+      [
+        "core",
+        "6.1.1"
+      ],
+      [
+        "rend",
+        "1.2.6"
+      ]
+    ],
+    "core@6.1.1": [],
+    "spec@3.5.2": [],
+    "val@1.1.2": [
+      [
+        "core",
+        "6.1.1"
+      ]
+    ],
+    "val@1.1.4": [
+      [
+        "core",
+        "6.1.1"
+      ]
+    ],
+    "rend@1.2.6": [
+      [
+        "parser",
+        "1.2.6"
+      ]
+    ],
+    "conv@7.4.5": [
+      [
+        "core",
+        "6.0.6"
+      ],
+      [
+        "rend",
+        "1.2.6"
+      ]
+    ],
+    "core@6.0.6": [],
+    "spec@3.5.1": [],
+    "client@10.1.0": [],
+    "parser@1.2.6": [],
+    "av@1.0.0": []
+  },
+  "views": {
+    "dev": [
+      {
+        "key": "vproxy",
+        "title": "Validation Proxy API",
+        "repo": "edicore-validation-proxy-api-src",
+        "branch": "dev",
+        "commit": "6f46636",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "7.6.1",
+            "projects": [
+              "ValidationProxyApi.Tests",
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "val",
+            "ver": "1.1.2",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "vversion",
+        "title": "Validation Version API",
+        "repo": "edicore-validation-version-api-src",
+        "branch": "dev",
+        "commit": "f26024a",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ValidationVersionApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ValidationVersionApi"
+            ]
+          },
+          {
+            "pkg": "val",
+            "ver": "1.1.4",
+            "projects": [
+              "ValidationVersionApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "cprivate",
+        "title": "Convert Private API",
+        "repo": "edicore-convert-private-api-src",
+        "branch": "dev",
+        "commit": "98f04a9",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertPrivateApi",
+              "ConvertPrivateCore"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertPrivateApi",
+              "ConvertPrivateApi.Tests"
+            ]
+          },
+          {
+            "pkg": "rend",
+            "ver": "1.2.6",
+            "projects": [
+              "ConvertPrivateCore"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertPrivateApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "ccore",
+        "title": "Convert Core API",
+        "repo": "edicore-convert-core-api-src",
+        "branch": "dev",
+        "commit": "e960afb",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertCoreApi"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertCoreApi.Tests",
+              "ConvertCoreApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertCoreApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "cas1",
+        "title": "Convert AS1 API",
+        "repo": "edicore-convert-as1-api-src",
+        "branch": "dev",
+        "commit": "1bab78c",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertAs1Api"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertAs1Api",
+              "Portima.Edi.Convert.As1.Tests"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertAs1Api"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chr",
+        "title": "Convert HR API",
+        "repo": "edicore-convert-hr-api-src",
+        "branch": "dev",
+        "commit": "08cb305",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertHrApi",
+              "ConvertHrApi.Tests"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertHrApi",
+              "ConvertHrApi.Tests"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertHrApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "ma",
+        "title": "MA API",
+        "repo": "editools-ma-api-src",
+        "branch": "dev",
+        "commit": "bcc8f70",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.4.5",
+            "projects": [
+              "MaApi.Shared"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "MaApi.Shared",
+              "MaApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.1",
+            "projects": [
+              "MaApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "resender",
+        "title": "Resender Tool API",
+        "repo": "editools-resender-api-src",
+        "branch": "dev",
+        "commit": "6d47672",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "Portima.ResenderTool.Api.Tests",
+              "Portima.ResenderTool.Api"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "Portima.ResenderTool.Api",
+              "Portima.ResenderTool.Core"
+            ]
+          },
+          {
+            "pkg": "parser",
+            "ver": "1.2.6",
+            "projects": [
+              "Portima.ResenderTool.Core"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.1",
+            "projects": [
+              "Portima.ResenderTool.Api"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "tb2",
+        "title": "Tb2SchemaUpdate job",
+        "repo": "edicore-tb2update-job-src",
+        "branch": "dev",
+        "commit": "4ac04c1",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "Tb2SchemaUpdate"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "edimerx",
+        "title": "EDIMERX API",
+        "repo": "edimerx-api-src",
+        "branch": "dev",
+        "commit": "e153ab3",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "av",
+            "ver": "1.0.0",
+            "projects": [
+              "Portima.Edi.Edimerx.Api.Common"
+            ]
+          },
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "Portima.Edi.Edimerx.Api.Handlers",
+              "Portima.Edi.Edimerx.Api"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "Portima.Edi.Edimerx.Api"
+            ]
+          },
+          {
+            "pkg": "parser",
+            "ver": "1.2.6",
+            "projects": [
+              "Portima.Edi.Edimerx.Api.Handlers"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "edimerxwh",
+        "title": "EDIMERX Webhooks API",
+        "repo": "edimerx-wh-api-src",
+        "branch": "dev",
+        "commit": "e46412a",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "EdimerxWebhooks.Infrastructure"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "EdimerxWebhooksApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "edimerxin",
+        "title": "EDIMERX Inbound",
+        "repo": "edimerx-inbound-src",
+        "branch": "dev",
+        "commit": "e2d1181",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "EdimerxInbound"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "EdimerxInbound"
+            ]
+          }
+        ]
+      }
+    ],
+    "main": [
+      {
+        "key": "vproxy",
+        "title": "Validation Proxy API",
+        "repo": "edicore-validation-proxy-api-src",
+        "branch": "main",
+        "commit": "6f46636",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "7.6.1",
+            "projects": [
+              "ValidationProxyApi.Tests",
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          },
+          {
+            "pkg": "val",
+            "ver": "1.1.2",
+            "projects": [
+              "ValidationProxyApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "vversion",
+        "title": "Validation Version API",
+        "repo": "edicore-validation-version-api-src",
+        "branch": "main",
+        "commit": "f26024a",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ValidationVersionApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ValidationVersionApi"
+            ]
+          },
+          {
+            "pkg": "val",
+            "ver": "1.1.4",
+            "projects": [
+              "ValidationVersionApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "cprivate",
+        "title": "Convert Private API",
+        "repo": "edicore-convert-private-api-src",
+        "branch": "main",
+        "commit": "98f04a9",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertPrivateApi",
+              "ConvertPrivateCore"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertPrivateApi",
+              "ConvertPrivateApi.Tests"
+            ]
+          },
+          {
+            "pkg": "rend",
+            "ver": "1.2.6",
+            "projects": [
+              "ConvertPrivateCore"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertPrivateApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "ccore",
+        "title": "Convert Core API",
+        "repo": "edicore-convert-core-api-src",
+        "branch": "main",
+        "commit": "e960afb",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertCoreApi"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertCoreApi.Tests",
+              "ConvertCoreApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertCoreApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "cas1",
+        "title": "Convert AS1 API",
+        "repo": "edicore-convert-as1-api-src",
+        "branch": "main",
+        "commit": "1bab78c",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertAs1Api"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertAs1Api",
+              "Portima.Edi.Convert.As1.Tests"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertAs1Api"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chr",
+        "title": "Convert HR API",
+        "repo": "edicore-convert-hr-api-src",
+        "branch": "main",
+        "commit": "08cb305",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.5.1",
+            "projects": [
+              "ConvertHrApi",
+              "ConvertHrApi.Tests"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.1.1",
+            "projects": [
+              "ConvertHrApi",
+              "ConvertHrApi.Tests"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.2",
+            "projects": [
+              "ConvertHrApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "ma",
+        "title": "MA API",
+        "repo": "editools-ma-api-src",
+        "branch": "main",
+        "commit": "bcc8f70",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "conv",
+            "ver": "7.4.5",
+            "projects": [
+              "MaApi.Shared"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "MaApi.Shared",
+              "MaApi"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.1",
+            "projects": [
+              "MaApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "resender",
+        "title": "Resender Tool API",
+        "repo": "editools-resender-api-src",
+        "branch": "main",
+        "commit": "6d47672",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "Portima.ResenderTool.Api.Tests",
+              "Portima.ResenderTool.Api"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "Portima.ResenderTool.Api",
+              "Portima.ResenderTool.Core"
+            ]
+          },
+          {
+            "pkg": "parser",
+            "ver": "1.2.6",
+            "projects": [
+              "Portima.ResenderTool.Core"
+            ]
+          },
+          {
+            "pkg": "spec",
+            "ver": "3.5.1",
+            "projects": [
+              "Portima.ResenderTool.Api"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "tb2",
+        "title": "Tb2SchemaUpdate job",
+        "repo": "edicore-tb2update-job-src",
+        "branch": "main",
+        "commit": "4139ebd",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "Tb2SchemaUpdate"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "edimerx",
+        "title": "EDIMERX API",
+        "repo": "edimerx-api-src",
+        "branch": "dev (no main)",
+        "commit": "e153ab3",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "av",
+            "ver": "1.0.0",
+            "projects": [
+              "Portima.Edi.Edimerx.Api.Common"
+            ]
+          },
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "Portima.Edi.Edimerx.Api.Handlers",
+              "Portima.Edi.Edimerx.Api"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "Portima.Edi.Edimerx.Api"
+            ]
+          },
+          {
+            "pkg": "parser",
+            "ver": "1.2.6",
+            "projects": [
+              "Portima.Edi.Edimerx.Api.Handlers"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "edimerxwh",
+        "title": "EDIMERX Webhooks API",
+        "repo": "edimerx-wh-api-src",
+        "branch": "main",
+        "commit": "e46412a",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "EdimerxWebhooks.Infrastructure"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "EdimerxWebhooksApi"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "edimerxin",
+        "title": "EDIMERX Inbound",
+        "repo": "edimerx-inbound-src",
+        "branch": "dev (no main)",
+        "commit": "e2d1181",
+        "source": "git",
+        "refs": [
+          {
+            "pkg": "client",
+            "ver": "10.1.0",
+            "projects": [
+              "EdimerxInbound"
+            ]
+          },
+          {
+            "pkg": "core",
+            "ver": "6.0.6",
+            "projects": [
+              "EdimerxInbound"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "changes": []
+}

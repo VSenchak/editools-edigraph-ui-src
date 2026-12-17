@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+# The scanned snapshot is a build artefact of the refresh; the seed copy lives in data/snapshot.json
+data/snapshot.previous.json
+data/*.tmp

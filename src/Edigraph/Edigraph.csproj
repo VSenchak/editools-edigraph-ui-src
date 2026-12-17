@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>Edigraph</RootNamespace>
+    <AssemblyName>Edigraph</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Edigraph.Tests" />
+  </ItemGroup>
+</Project>
